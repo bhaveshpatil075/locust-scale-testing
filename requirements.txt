@@ -1,0 +1,7 @@
+locust
+pyyaml
+faker
+prometheus_client
+click
+selenium
+locust-plugins

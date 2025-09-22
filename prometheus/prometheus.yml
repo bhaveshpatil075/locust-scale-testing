@@ -1,0 +1,26 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: 'locust-metrics'
+    static_configs:
+      - targets: ['locust-master:8002']
+    metrics_path: '/metrics'
+    scrape_interval: 5s
+
+  - job_name: 'locust-master'
+    static_configs:
+      - targets: ['locust-master:8089']
+    metrics_path: '/stats/requests/csv'
+    scrape_interval: 5s
+
+  - job_name: 'locust-workers'
+    static_configs:
+      - targets: ['locust-worker-1:8089', 'locust-worker-2:8089', 'locust-worker-3:8089']
+    metrics_path: '/stats/requests/csv'
+    scrape_interval: 5s
+
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']

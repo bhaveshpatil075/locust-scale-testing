@@ -1,0 +1,2194 @@
+- url: http://localhost/Wizer/Authentication/Authenticate
+  method: POST
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Content-Length: '37'
+    Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+    Host: localhost
+    Origin: http://localhost
+    Referer: http://localhost/Wizer/Wizer/Logout
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: email=admin&pass=wizer&language=en-US
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/Authentication/GetParticipations
+  method: POST
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Content-Length: '0'
+    Host: localhost
+    Origin: http://localhost
+    Referer: http://localhost/Wizer/Wizer/Logout
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/Authentication/GetApplications
+  method: POST
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Content-Length: '0'
+    Host: localhost
+    Origin: http://localhost
+    Referer: http://localhost/Wizer/Wizer/Logout
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/Authentication/SelectParticipation
+  method: POST
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Content-Length: '55'
+    Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+    Host: localhost
+    Origin: http://localhost
+    Referer: http://localhost/Wizer/Wizer/Logout
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: participationId=176282&application=Management&language=
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/Application?fromGateway=false
+  method: GET
+  headers:
+    Accept: text/html, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/VoteAPI/GetOfflineInfo
+  method: POST
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Content-Length: '0'
+    Host: localhost
+    Origin: http://localhost
+    Referer: http://localhost/Wizer
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/Authoring/templates/layout.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/validator/validator.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/management/management.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/events/eventSelector.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/assessment/assessorHomePage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/assessment/sideBySidePageModal.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/assessment/assessorAgendaView.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/events/createEvent.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/collections/encodingSelector.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/phonebank/phonebankHomePage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/phonebank/phonebankHomePageList.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/operator/operatorHomePage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/operator/actionXmlTextbox.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/operator/fullScreenModalTemplate.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/registrationHomePage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/timezoneList.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/registrationSessionList.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/registrationSessionUsers.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/registrationBatchTemplates.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/registrationBatchSessionTemplate.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/registrationModal.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/registrationFilters.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/RegistrationBatchSessionListTemplate.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/events/sessions.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/events/sessionList.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/adminOverview/adminOverviewSessionDetails.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/adminOverview/adminOverviewPage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/adminOverview/adminOverviewUserList.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/adminOverview/adminOverviewFilter.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/cloudFront/cloudFrontPage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/cloudFront/cloudFrontUrls.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/template/templatePage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/company/company.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/header/leftMenu.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/management/importFile.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/management/confirmPage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/management/loadingPage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/addSession.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/additionalInfoTemplate.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/company/companySelector.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/leadAssessorTemplate.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/editSession.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/assessmentPhone.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/editCohort.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/cohortParticipant.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/cohortParticipantTemplate.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/editDelivery.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/deliveryParticipant.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/deliveryFacilitator.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/registration/deliveryParticipantTemplate.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/models/user.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/models/permissionListInSessions.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/users/userCreate.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/operator/sectionList.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/collections/sectionListPage.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/events/sessionDetails.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/models/company.tr.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/company/companyCreate.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/models/userProfile.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/events/groupSelector.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/models/questionListInProfile.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/models/permissionListInProfile.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/users/userNotifications.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/users/addTeam.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/users/addTeamAddUsers.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/users/addTeamAddQuestions.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/users/addTestUsers.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/users/testUsers.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/users/addTestAddUsers.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/users/addTestAddQuestions.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/EventAdmin/GetAllEventsWithPrivileges
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/Authoring/templates/header/managementMenu.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/footer/footer.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/EventAdmin/ExistsActionXml?actionName=managementhome&eventName={1}
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/Management/LoggedInUser
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/experienceManagement.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/collections/experienceManagementEvents.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/events/importZipDialog.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/events/updateZipDialog.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/events/simpleAlertPopup.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/copyEvent.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/exportZipDialog.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/assessmentConfiguration.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/assessmentBasicData.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/assessment/assessmentCapabilities.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/assessment/assessmentbehaviour.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/assessment/assessmentCapabilityMatrixOptions.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/assessment/assessmentBehaviourOptions.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/assessmentAssessors.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/assessmentAssessorsOneAssessor.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/assessmentModuleExercise.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/assessmentModuleGroups.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/assessmentModuleGroup.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/assessmentModules.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/assessmentModule.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/reporting.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/reportingList.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/Language.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/LanguageConfiguration.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/languageList.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/notifications.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/notificationReports.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/notificationConfiguration.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/notificationOverview.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/notificationRecipients.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/notificationDistributionRules.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/notificationDistributionCondition.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/notificationReportsData.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/notificationTimeBasedVote.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/dataExport.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/dataExportConfiguration.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/dataExportComposeNew.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/dataExportAddQuestions.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/dataExportAddNewQuestions.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/dataExportEventData.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/previewdataexport.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/batchTemplates.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/batchTemplatesConfig.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/batchTemplatesPattern.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/experienceConfiguration.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/experienceSubsystemConfiguration.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/userExpiry.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/Authoring/templates/experienceManagement/experienceOtherConfiguration.dot.html?cacheId=23209
+  method: GET
+  headers:
+    sec-ch-ua-platform: '"Windows"'
+    Referer: http://localhost/Wizer/Authoring/
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: true
+- url: http://localhost/Wizer/EventAdmin/GetlLoggedinEvent
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/signalr/negotiate?clientProtocol=1.5&connectionData=%5B%7B%22name%22%3A%22wizerproxy%22%7D%5D&_=1758199270101
+  method: GET
+  headers:
+    Accept: text/plain, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Content-Type: application/json; charset=UTF-8
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context:
+  - ConnectionToken
+  - ConnectionId
+  - uuid_2
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/signalr/start?transport=webSockets&clientProtocol=1.5&connectionToken=7IDnTV6zt2rBWmOEeJWBYgxpAxTF5saNQu%2BY4r4JFwCq3gi87vd2kGCuxDbpHOyRkgh9%2FB66uvBkN41bb1KGr3K5SICy1KbvLv%2Bqrq7FWsowR4LTJRfV4lhqLvpHorT3&connectionData=%5B%7B%22name%22%3A%22wizerproxy%22%7D%5D&_=1758199270234
+  method: GET
+  headers:
+    Accept: text/plain, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Content-Type: application/json; charset=UTF-8
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/Company/GetAllCompanys
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=bh&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=bha&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=bhav&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=bhave&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=bhaves&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=bhavesh&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=bhavesh.&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=bhavesh.p&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserAdmin?start=0&total=20&filterBy=bhavesh.pa&sortBy=&sortOrder=
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserProfile?userId=84469
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/UserProfile?userId=72500
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/GetGroups?participationId=173010&removeMine=true
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/GetGroups?participationId=174451&removeMine=true
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context: []
+  use_context: []
+  frontend_task: false
+- url: http://localhost/Wizer/UserAdmin/AllVotes?eventId=5786&participationId=174451
+  method: GET
+  headers:
+    Accept: application/json, text/javascript, */*; q=0.01
+    Accept-Encoding: gzip, deflate, br, zstd
+    Accept-Language: en-US,en;q=0.9,hi;q=0.8,mr;q=0.7
+    Connection: keep-alive
+    Host: localhost
+    Referer: http://localhost/Wizer/Authoring/
+    Sec-Fetch-Dest: empty
+    Sec-Fetch-Mode: cors
+    Sec-Fetch-Site: same-origin
+    User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+      like Gecko) Chrome/140.0.0.0 Safari/537.36
+    X-Requested-With: XMLHttpRequest
+    sec-ch-ua: '"Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"'
+    sec-ch-ua-mobile: ?0
+    sec-ch-ua-platform: '"Windows"'
+  body: null
+  set_context:
+  - uuid_0
+  use_context: []
+  frontend_task: false

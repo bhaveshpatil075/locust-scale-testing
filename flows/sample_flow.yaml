@@ -1,0 +1,19 @@
+flows:
+  - name: LoginAndBrowse
+    weight: 5
+    steps:
+      - post: /api/login
+        json:
+          username: "{{random_username}}"
+          password: "{{random_password}}"
+      - get: /api/products
+      - get: /api/products/{{random_product_id}}
+
+  - name: Checkout
+    weight: 2
+    steps:
+      - post: /api/cart/add
+        json:
+          product_id: "{{random_product_id}}"
+          quantity: 1
+      - post: /api/checkout

@@ -1,0 +1,110 @@
+{
+    "annotations": {
+      "list": []
+    },
+    "editable": true,
+    "gnetId": null,
+    "graphTooltip": 0,
+    "id": null,
+    "iteration": 1716067200000,
+    "panels": [
+      {
+        "title": "Active Users",
+        "type": "timeseries",
+        "targets": [
+          {
+            "expr": "locust_active_users",
+            "legendFormat": "Active Users",
+            "refId": "A"
+          }
+        ],
+        "gridPos": { "x": 0, "y": 0, "w": 12, "h": 6 }
+      },
+      {
+        "title": "Request Rate (RPS)",
+        "type": "timeseries",
+        "targets": [
+          {
+            "expr": "locust_request_rate",
+            "legendFormat": "Requests/sec",
+            "refId": "B"
+          }
+        ],
+        "gridPos": { "x": 12, "y": 0, "w": 12, "h": 6 }
+      },
+      {
+        "title": "Error Rate (%)",
+        "type": "timeseries",
+        "targets": [
+          {
+            "expr": "locust_error_rate",
+            "legendFormat": "Error %",
+            "refId": "C"
+          }
+        ],
+        "gridPos": { "x": 0, "y": 6, "w": 12, "h": 6 }
+      },
+      {
+        "title": "95th Percentile Latency",
+        "type": "timeseries",
+        "targets": [
+          {
+            "expr": "histogram_quantile(0.95, sum(rate(locust_request_duration_seconds_bucket[1m])) by (le))",
+            "legendFormat": "p95 latency",
+            "refId": "D"
+          }
+        ],
+        "gridPos": { "x": 12, "y": 6, "w": 12, "h": 6 }
+      },
+      {
+        "title": "Login Success Rate (%)",
+        "type": "stat",
+        "targets": [
+          {
+            "expr": "(login_success_total / login_attempts_total) * 100",
+            "legendFormat": "Login Success %",
+            "refId": "E"
+          }
+        ],
+        "gridPos": { "x": 0, "y": 12, "w": 6, "h": 6 }
+      },
+      {
+        "title": "Checkout Conversion (%)",
+        "type": "stat",
+        "targets": [
+          {
+            "expr": "(checkout_success_total / checkout_attempts_total) * 100",
+            "legendFormat": "Checkout Conversion %",
+            "refId": "F"
+          }
+        ],
+        "gridPos": { "x": 6, "y": 12, "w": 6, "h": 6 }
+      },
+      {
+        "title": "Error Breakdown by Status Code",
+        "type": "barchart",
+        "targets": [
+          {
+            "expr": "sum by (error_type) (locust_errors_total)",
+            "legendFormat": "{{error_type}}",
+            "refId": "G"
+          }
+        ],
+        "gridPos": { "x": 12, "y": 12, "w": 12, "h": 6 }
+      }
+    ],
+    "schemaVersion": 37,
+    "style": "dark",
+    "tags": ["locust", "prometheus", "load-testing"],
+    "templating": { "list": [] },
+    "time": {
+      "from": "now-15m",
+      "to": "now"
+    },
+    "timepicker": {},
+    "timezone": "",
+    "title": "Locust Observability Dashboard",
+    "uid": "locust-observability",
+    "version": 1
+  }
+  
