@@ -15,6 +15,7 @@ services:
       - LOCUST_WEB_PORT=8089
       - LOCUST_CSV=results
       - LOCUST_HTML=results/report.html
+      - LOCUST_HOST=http://host.docker.internal
     volumes:
       - ./results:/app/results
       - ./locust_scripts:/app/locust_scripts
@@ -24,7 +25,6 @@ services:
       --master
       --web-host=0.0.0.0
       --web-port=8089
-      --host=http://host.docker.internal:3000
       --csv=results/locust
       --html=results/locust_report.html
     networks:
@@ -40,6 +40,7 @@ services:
       - LOCUST_MODE=worker
       - LOCUST_MASTER_HOST=locust-master
       - LOCUST_MASTER_PORT=5557
+      - LOCUST_HOST=http://host.docker.internal
     volumes:
       - ./locust_scripts:/app/locust_scripts
       - ./flows:/app/flows
@@ -48,7 +49,6 @@ services:
       --worker
       --master-host=locust-master
       --master-port=5557
-      --host=http://host.docker.internal:3000
     networks:
       - locust-network
     depends_on:
@@ -61,6 +61,7 @@ services:
       - LOCUST_MODE=worker
       - LOCUST_MASTER_HOST=locust-master
       - LOCUST_MASTER_PORT=5557
+      - LOCUST_HOST=http://host.docker.internal
     volumes:
       - ./locust_scripts:/app/locust_scripts
       - ./flows:/app/flows
@@ -69,7 +70,6 @@ services:
       --worker
       --master-host=locust-master
       --master-port=5557
-      --host=http://host.docker.internal:3000
     networks:
       - locust-network
     depends_on:
@@ -82,6 +82,7 @@ services:
       - LOCUST_MODE=worker
       - LOCUST_MASTER_HOST=locust-master
       - LOCUST_MASTER_PORT=5557
+      - LOCUST_HOST=http://host.docker.internal
     volumes:
       - ./locust_scripts:/app/locust_scripts
       - ./flows:/app/flows
@@ -90,7 +91,6 @@ services:
       --worker
       --master-host=locust-master
       --master-port=5557
-      --host=http://host.docker.internal:3000
     networks:
       - locust-network
     depends_on:
@@ -132,16 +132,6 @@ services:
     depends_on:
       - prometheus
 
-  # Sample target application (optional - for testing)
-  target-app:
-    image: nginx:alpine
-    container_name: target-app
-    ports:
-      - "3000:80"
-    volumes:
-      - ./target-app:/usr/share/nginx/html
-    networks:
-      - locust-network
 
 volumes:
   prometheus_data:

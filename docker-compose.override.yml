@@ -25,7 +25,7 @@ services:
       --worker
       --master-host=locust-master
       --master-port=5557
-      --host=http://host.docker.internal:3000
+      --host=http://localhost
     networks:
       - locust-network
     depends_on:
